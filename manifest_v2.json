@@ -1,0 +1,60 @@
+{
+  "item": {
+    "id": "979898034942",
+    "restype": "watchface",
+    "name": "『刻』系列表盘",
+    "description": "『红妆留雅韵，方寸见芳姿』\n卡片版式表盘，时间、日期、电量布局简洁\n如需了解更多表盘详细，请点击上方链接",
+    "preview": [
+      "media/1000136775.webp",
+      "media/1000136776.webp",
+      "media/1000136779.png",
+      "media/1000136769.png"
+    ],
+    "icon": "media/1000136773.webp",
+    "cover": "media/1000136775.webp",
+    "author": [
+      {
+        "name": "abc",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "9pro",
+      "url": "https://afdian.com/item/a3150e86b5d711f1bc345254001e7c00",
+      "icon": "link-simple"
+    },
+    {
+      "title": "10pro",
+      "url": "https://afdian.com/item/91e75c44b5d811f18c2a52540025c377",
+      "icon": "link-simple"
+    }
+  ],
+  "downloads": {
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/刻系列-鸣潮 10pro 预览版.bin",
+      "versionCode": 65536
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/刻系列-鸣潮 9pro 预览版.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {
+    "trialDownloads": {
+      "xmb10p": {
+        "version": "1.0.0",
+        "file_name": "downloads/trial/刻系列-绝区零 10pro 预览版.bin",
+        "versionCode": 65536
+      },
+      "xmb9p": {
+        "version": "1.0.0",
+        "file_name": "downloads/trial/刻系列-绝区零 9pro 预览版.bin",
+        "versionCode": 65536
+      }
+    }
+  }
+}
