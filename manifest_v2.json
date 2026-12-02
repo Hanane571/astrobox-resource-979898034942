@@ -21,12 +21,12 @@
   },
   "links": [
     {
-      "title": "9pro",
+      "title": "点击此处了解『刻』系列9pro表盘",
       "url": "https://afdian.com/item/a3150e86b5d711f1bc345254001e7c00",
       "icon": "link-simple"
     },
     {
-      "title": "10pro",
+      "title": "点击此处了解『刻』系列10pro表盘",
       "url": "https://afdian.com/item/91e75c44b5d811f18c2a52540025c377",
       "icon": "link-simple"
     }
@@ -44,17 +44,6 @@
     }
   },
   "ext": {
-    "trialDownloads": {
-      "xmb10p": {
-        "version": "1.0.0",
-        "file_name": "downloads/trial/刻系列-绝区零 10pro 预览版.bin",
-        "versionCode": 65536
-      },
-      "xmb9p": {
-        "version": "1.0.0",
-        "file_name": "downloads/trial/刻系列-绝区零 9pro 预览版.bin",
-        "versionCode": 65536
-      }
-    }
+    "enableAstroBoxCreatorFeatures": true
   }
 }
